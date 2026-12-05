@@ -25,8 +25,6 @@ Things searched: Arduino Servo Library
 Methods (attach, write), search: ESP32Servo.h
 
 We will use 1 essp32, 4 servos in the body of the plane.
-
-Calcs: 
  
 Figure: Shows the three axes of the plane, which will be used to calculate the forces
 
